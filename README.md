@@ -1,8 +1,8 @@
 # Minimum Spanning Tree Blitz Solver
 
-[![Competition](https://img.shields.io/badge/competition-Minimum%20Spanning%20Tree%20Blitz-brightgreen)](https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
-[![Prize](https://img.shields.io/badge/prize-%242-gold)](https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
-[![Status](https://img.shields.io/badge/status-built%20%26%20verified-blue)](https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![make.fun · u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/chuen4802-rgb/mst-blitz-solver/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/chuen4802-rgb/mst-blitz-solver/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 
 Exact MST solver for the make.fun competition
 "Minimum Spanning Tree Blitz: Fastest Solver Wins" (slug:
@@ -32,3 +32,5 @@ All 7 public examples pass (ex1-brief, ex2-brief, ex3-brief,
 ex4-one-vertex, ex5-edges, ex6-no-edges, p1-practice). The practice
 test (17,600 vertices, 50,600 edges) runs in ~0.13-0.20 s wall clock
 locally, far inside its 1.5 s cap.
+
+Built for the [make.fun competition](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa).
